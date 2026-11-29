@@ -24026,6 +24026,120 @@
           "data_source_note": "coingecko+ordiscan"
         }
       }
+    },
+    {
+      "date": "2026-11-29",
+      "captured_at": "2026-11-29T16:07:05Z",
+      "teams": {
+        "TURBO": {
+          "mcap": 39076631,
+          "fdv": 39076631,
+          "price": 0.0005663,
+          "vol_24h": 344.65,
+          "liq": 52281.65,
+          "change_24h": -1.05
+        },
+        "MASK": {
+          "mcap": 865856,
+          "fdv": 865506,
+          "price": 0.0008659,
+          "vol_24h": 942.09,
+          "liq": 170877.03,
+          "change_24h": 4.3
+        },
+        "NEURO": {
+          "mcap": 11555,
+          "fdv": 11555,
+          "price": 1.383e-07,
+          "vol_24h": 1.75,
+          "liq": 6022.48,
+          "change_24h": -1.64
+        },
+        "SUS": {
+          "mcap": 105561,
+          "fdv": 105561,
+          "price": 0.0001186,
+          "vol_24h": 1643.97,
+          "liq": 26532.39,
+          "change_24h": -3.79
+        },
+        "LOL": {
+          "mcap": 57475,
+          "fdv": 57475,
+          "price": 5.759e-05,
+          "vol_24h": 73.77,
+          "liq": 26984.08,
+          "change_24h": -0.1
+        },
+        "SHIH": {
+          "error": "no pairs found"
+        },
+        "VIBECOIN": {
+          "mcap": 1207063,
+          "fdv": 1207063,
+          "price": 0.001207,
+          "vol_24h": 1191.04,
+          "liq": 80597.43,
+          "change_24h": -0.14
+        },
+        "MARS": {
+          "error": "no pairs found"
+        },
+        "420BLAZEIT": {
+          "mcap": 499682,
+          "fdv": 499682,
+          "price": 0.0004996,
+          "vol_24h": 248.24,
+          "liq": 51804.17,
+          "change_24h": 2.85
+        },
+        "PUP": {
+          "mcap": 132172,
+          "fdv": 132172,
+          "price": 0.0001321,
+          "vol_24h": 870.73,
+          "liq": 92835.54,
+          "change_24h": -2.76
+        },
+        "PEPONK": {
+          "error": "no pairs found"
+        },
+        "MOMO": {
+          "mcap": 90463,
+          "fdv": 90871,
+          "price": 9.087e-05,
+          "vol_24h": 87.31,
+          "liq": 39041.02,
+          "change_24h": 1.34
+        },
+        "DOBERMANN": {
+          "mcap": 651572,
+          "fdv": 651572,
+          "price": 0.0006532,
+          "vol_24h": 1254.38,
+          "liq": 62973.5,
+          "change_24h": 1.28
+        },
+        "MONKO": {
+          "mcap": 66699,
+          "fdv": 66699,
+          "price": 6.884e-05,
+          "vol_24h": 2.07,
+          "liq": 19266.72,
+          "change_24h": 2.46
+        },
+        "BILLY": {
+          "mcap": 894523,
+          "fdv": 894523,
+          "price": 0.00089452,
+          "vol_24h": 10616.0,
+          "liq": null,
+          "change_24h": -7.64534,
+          "btc_mcap": 16.18,
+          "btc_price_sats": 1.6189,
+          "data_source_note": "coingecko+ordiscan"
+        }
+      }
     }
   ]
 }
